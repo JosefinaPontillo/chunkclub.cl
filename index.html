@@ -1,0 +1,523 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>CHUNK CLUB | Cookies online</title>
+
+  <meta name="description"
+        content="CHUNK CLUB: cookies grandes, antojos resueltos. Tienda online de cookies en Chile.">
+
+  <link rel="icon" href="images/icono.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <!-- ENCABEZADO -->
+
+  <header class="header">
+
+    <nav class="navegacion">
+
+      <div class="nav-izquierda">
+        <a href="#inicio">INICIO</a>
+        <a href="#nosotros">NOSOTROS</a>
+      </div>
+
+      <a href="#inicio" class="logo">
+        <img src="images/logo.png" alt="Logo CHUNK CLUB">
+      </a>
+
+      <div class="nav-derecha">
+        <a href="#packs">PACKS</a>
+        <a href="#contacto">CONTACTO</a>
+      </div>
+
+    </nav>
+
+    <!-- MENÚ HAMBURGUESA PARA CELULAR -->
+
+    <button
+      id="boton-menu"
+      class="menu-hamburguesa"
+      type="button"
+      aria-label="Abrir menú"
+      aria-expanded="false"
+      aria-controls="menu-movil">
+
+      <span></span>
+      <span></span>
+      <span></span>
+
+    </button>
+
+    <nav id="menu-movil" class="menu-movil">
+      <a href="#inicio">INICIO</a>
+      <a href="#nosotros">NOSOTROS</a>
+      <a href="#packs">PACKS</a>
+      <a href="#contacto">CONTACTO</a>
+    </nav>
+
+  </header>
+
+
+  <main>
+
+    <!-- PÁGINA DE INICIO -->
+
+    <section id="inicio" class="pantalla activa">
+
+      <div class="hero">
+
+        <video
+          id="video-inicio"
+          autoplay
+          muted
+          loop
+          playsinline
+          preload="metadata"
+          poster="images/classic chunk.jpg">
+
+          <source
+            src="images/videoinicio.mp4"
+            type="video/mp4">
+
+        </video>
+
+        <div class="hero-overlay"></div>
+
+        <a href="#packs" class="boton-packs">
+          VER PACKS
+        </a>
+
+      </div>
+
+      <div class="titulo-inicio">
+
+        <h1>NUESTRAS CHUNKS</h1>
+
+        <p>Descubre todos nuestros sabores.</p>
+
+      </div>
+
+
+      <!-- CATÁLOGO DE COOKIES -->
+
+      <div class="grilla-cookies">
+
+        <!-- CLASSIC -->
+
+        <a href="#cookie/clasica" class="cookie">
+
+          <img
+            src="images/01_classic_chunk.png"
+            alt="Classic Chunk">
+
+          <h2>CLASSIC CHUNK</h2>
+
+          <p>Simple, clásica, irresistible.</p>
+
+        </a>
+
+
+        <!-- OREO -->
+
+        <a href="#cookie/oreo" class="cookie">
+
+          <img
+            src="images/02_oreo_chunk.png"
+            alt="Oreo Chunk">
+
+          <h2>OREO CHUNK</h2>
+
+          <p>El chocolate nunca sobra.</p>
+
+        </a>
+
+
+        <!-- RED VELVET -->
+
+        <a href="#cookie/red" class="cookie">
+
+          <img
+            src="images/03_red_velvet.png"
+            alt="Red Velvet">
+
+          <h2>RED VELVET</h2>
+
+          <p>Tu red flag favorita.</p>
+
+        </a>
+
+
+        <!-- MANJAR -->
+
+        <a href="#cookie/manjar" class="cookie">
+
+          <img
+            src="images/04_manjar_chunk.png"
+            alt="Manjar Chunk">
+
+          <h2>MANJAR CHUNK</h2>
+
+          <p>Adictos al manjar.</p>
+
+        </a>
+
+
+        <!-- PROTE -->
+
+        <a href="#cookie/proteina" class="cookie">
+
+          <img
+            src="images/05_prote_chunk.png"
+            alt="Prote Chunk">
+
+          <h2>PROTE CHUNK</h2>
+
+          <p>Más power, mismo antojo.</p>
+
+        </a>
+
+
+        <!-- VEGANA -->
+
+        <a href="#cookie/vegana" class="cookie">
+
+          <img
+            src="images/06_vegan_chunk.png"
+            alt="Vegan Chunk">
+
+          <h2>VEGAN CHUNK</h2>
+
+          <p>Todo el sabor, plant based.</p>
+
+        </a>
+
+      </div>
+
+    </section>
+
+
+    <!-- FICHA INDIVIDUAL DE CADA COOKIE -->
+
+    <section id="detalle" class="pantalla pagina-interna">
+
+      <div class="detalle-cookie">
+
+        <img
+          id="detalle-foto"
+          class="detalle-foto"
+          src="images/classic chunk.jpg"
+          alt="Cookie">
+
+        <div class="detalle-texto">
+
+          <h1 id="detalle-nombre"></h1>
+
+          <p id="detalle-descripcion"></p>
+
+          <div
+            id="detalle-ingredientes"
+            class="ingredientes">
+          </div>
+
+        </div>
+
+      </div>
+
+      <a href="#inicio" class="volver">
+        ← Volver a nuestras cookies
+      </a>
+
+    </section>
+
+
+    <!-- NOSOTROS -->
+
+    <section id="nosotros"
+             class="pantalla pagina-interna nosotros">
+
+      <div class="foto-seccion">
+
+        <img
+          src="images/nosotros.jpg"
+          alt="Cookies CHUNK CLUB">
+
+      </div>
+
+      <div class="texto-seccion">
+
+        <h1>NOSOTROS</h1>
+
+        <h2>Cookies grandes, antojos resueltos.</h2>
+
+        <p>
+          Creemos que una buena cookie no es cualquier
+          antojo. Por eso creamos cookies grandes,
+          chunky y llenas de sabor, de esas que no
+          te dejan con ganas de más.
+        </p>
+
+        <p>
+          Somos una tienda 100 % online, pensada para
+          acompañarte en cualquier momento del día
+          (o de la noche). Con horarios extendidos,
+          porque sabemos que los mejores bajones
+          no siempre tienen horario.
+        </p>
+
+        <a href="#inicio" class="boton-secundario">
+          DESCUBRÍ LAS COOKIES
+        </a>
+
+      </div>
+
+    </section>
+
+
+   
+<!-- PACKS -->
+
+<section id="packs" class="pantalla pagina-interna">
+
+  <div class="packs-contenido">
+
+    <!-- FOTO DE LOS PACKS -->
+
+    <div class="packs-imagen">
+      <img
+        src="images/PACK.jpg"
+        alt="Cajas de cookies CHUNK CLUB">
+    </div>
+
+
+    <!-- BOTONES DE PACKS -->
+
+    <div class="packs-informacion">
+
+      <h1>NUESTROS PACKS</h1>
+
+      <div class="packs-botones">
+
+        <!-- PACK 4 -->
+
+        <a
+          href="https://wa.me/56966272221?text=Hola%21%20Quiero%20pedir%20un%20pack%20de%204%20cookies."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="boton-pack">
+
+          <span class="nombre-pack">4 CHUNKS</span>
+          <span class="precio-hover">$12.000 CLP</span>
+
+        </a>
+
+
+        <!-- PACK 6 -->
+
+        <a
+          href="https://wa.me/56966272221?text=Hola%21%20Quiero%20pedir%20un%20pack%20de%206%20cookies."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="boton-pack">
+
+          <span class="nombre-pack">6 CHUNKS</span>
+          <span class="precio-hover">$17.000 CLP</span>
+
+        </a>
+
+
+        <!-- PACK 12 -->
+
+        <a
+          href="https://wa.me/56966272221?text=Hola%21%20Quiero%20pedir%20un%20pack%20de%2012%20cookies."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="boton-pack">
+
+          <span class="nombre-pack">12 CHUNKS</span>
+          <span class="precio-hover">$32.000 CLP</span>
+
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+
+    <!-- CONTACTO -->
+
+    <section id="contacto"
+             class="pantalla pagina-interna contacto">
+
+      <div class="foto-seccion">
+
+        <img
+          src="images/contacto.jpg"
+          alt="Cookies CHUNK CLUB">
+
+      </div>
+
+      <div class="texto-seccion">
+
+        <h1>CONTACTO</h1>
+
+        <h2>¿ANTOJO A CUALQUIER HORA?</h2>
+
+        <p>
+          <strong>Horario de pedidos</strong>
+          <br>
+          Todos los días, de 10:00 a 01:00 hrs.
+        </p>
+
+        <p>
+          <strong>Tienda 100 % online</strong>
+          <br>
+          Realizá tu pedido por WhatsApp.
+        </p>
+
+        <p>
+          Envíos en la Región Metropolitana, Chile.
+        </p>
+
+        <a
+          href="https://wa.me/56966272221"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="boton-secundario">
+
+          PEDIR POR WHATSAPP
+
+        </a>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+  <div class="footer-redes">
+
+    <!-- INSTAGRAM -->
+
+    <a
+      href="https://www.instagram.com/chunkclub.cl/"
+      target="_blank"
+      rel="noopener noreferrer">
+
+      <svg
+        viewBox="0 0 24 24"
+        width="25"
+        height="25"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.8"
+        aria-hidden="true">
+
+        <rect
+          x="2.5" y="2.5"
+          width="19" height="19"
+          rx="5"/>
+
+        <circle cx="12" cy="12" r="4"/>
+
+        <circle
+          cx="17.7" cy="6.5"
+          r="1"
+          fill="currentColor"
+          stroke="none"/>
+
+      </svg>
+
+      <span>@chunkclub.cl</span>
+
+    </a>
+
+
+    <!-- TIKTOK -->
+
+    <a
+      href="https://www.tiktok.com/@chunkclub.cl"
+      target="_blank"
+      rel="noopener noreferrer">
+
+      <svg
+        viewBox="0 0 24 24"
+        width="25"
+        height="25"
+        fill="currentColor"
+        aria-hidden="true">
+
+        <path d="M16.8 2h-3.4v13.2a3.2 3.2 0 1 1-3.2-3.2c.3 0 .6 0 .9.1V8.7a6.6 6.6 0 1 0 5.7 6.5V8.6a8 8 0 0 0 4.4 1.3V6.5A4.5 4.5 0 0 1 16.8 2Z"/>
+
+      </svg>
+
+      <span>@chunkclub.cl</span>
+
+    </a>
+
+
+    <!-- WHATSAPP -->
+
+    <a
+      href="https://wa.me/56966272221"
+      target="_blank"
+      rel="noopener noreferrer">
+
+      <svg
+        viewBox="0 0 24 24"
+        width="25"
+        height="25"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.7"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true">
+
+        <path d="M21 11.5a9 9 0 0 1-13 8L3 21l1.5-5A9 9 0 1 1 21 11.5Z"/>
+
+        <path d="M8 8.5c.5 3.5 3 6 6.5 7l1.6-1.6"/>
+
+      </svg>
+
+      <span>WhatsApp: +56 9 6627 2221</span>
+
+    </a>
+
+  </div>
+
+
+  <!-- INFORMACIÓN A LA DERECHA -->
+
+  <div class="footer-info">
+
+    <p class="footer-tienda">
+      Tienda 100% online
+    </p>
+
+    <p class="footer-envios">
+      Envíos en la Región Metropolitana, Chile
+    </p>
+
+  </div>
+
+</footer>
